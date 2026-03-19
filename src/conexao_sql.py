@@ -3,9 +3,9 @@ print(pyodbc.drivers())
 
 def conectar():
     server = r"MSI\SQLEXPRESS"
-    base = "FATURA_C6"
-    usuario="test"
-    senha="cpa1234"
+    base = "Base"
+    usuario="Usuario"
+    senha="Senha_sql"
     conn = pyodbc.connect(
         'DRIVER={ODBC Driver 17 for SQL Server};'
         f'SERVER={server};'
